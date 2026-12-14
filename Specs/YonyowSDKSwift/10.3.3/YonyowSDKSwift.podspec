@@ -30,7 +30,7 @@ and use StoreKit 2 on iOS 15+ devices when available.
   s.source           = {
     :http => 'http://nexus.yonyow.com/repository/yonyowsdk-raw/YonyowSDKSwift/10.3.3/YonyowSDKSwift.xcframework.zip',
     :type => :zip,
-    :sha256 => '840f5e210536947baca0a7b056ccb32b193a2429885bdef46eec82c6acf6b781'
+    :sha256 => '5064a187940aa2e69b969702259d1d309647ac2c2321456c9148b8c2695db9b7'
   }
 
   # Framework
