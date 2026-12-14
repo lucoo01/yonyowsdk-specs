@@ -16,7 +16,7 @@ BREAKING CHANGE: All class prefixes changed from JLH to YYS.
   s.source           = {
     :http => 'http://nexus.yonyow.com/repository/yonyowsdk-raw/YonyowSDK/10.3.3/YonyowSDK.xcframework.zip',
     :type => :zip,
-    :sha256     => '989612e831c674b605deac2048b1e91f73453e4380622909ce7e3158380d1828'
+    :sha256     => 'a646dc8bcc179d37c3c49fabbc2a1cf07022a09435361111b325a17451074c58'
   }
 
   # 指定 xcframework 在解压后的位置（相对于 zip 根目录）
